@@ -1,0 +1,18 @@
+# Condicionales y Ciclos Repetitivos en Python
+## Condicionales
+### Condicional if
+La sentencia 'if' en Python es una herramienta fundamental para ejecutar código basado en condiciones. Se utiliza para verificar si una condición es verdadera y, si lo es, ejecuta un bloque de código asociado a esa condición. Si la condición es falsa, se omite el bloque 'if' y el programa sigue con la siguiente instrucción. Esto permite bifurcar el flujo del programa según condiciones específicas.
+### Condicional if-else
+La sentencia "If-else" en programación se utiliza para ejecutar diferentes bloques de código según si una condición es verdadera o falsa. Si la condición especificada en el "If" es verdadera, se ejecuta el bloque de código correspondiente a ese "If". En cambio, si la condición es falsa, se ejecuta el bloque de código asociado al "Else". El bloque "Else" se activa solo cuando la condición del "If" es falsa, y sus acciones se llevan a cabo en ese caso. En resumen, "If" y "Else" permiten bifurcar el flujo del programa dependiendo de la evaluación de una condición.
+### Condicional anidado
+Una sentencia "if" o "if-else" dentro de otro bloque de "if" o "if-else" se denomina "if" anidado. Se utiliza para filtrar una variable múltiples veces y verificar varias condiciones. En las sentencias "if" anidadas, la indentación es crucial para definir el alcance de cada bloque de código. Aunque es posible anidar indefinidamente, cada anidación adicional afecta la optimización del programa y lo hace más complejo de comprender. Se recomienda minimizar el número de anidaciones para mantener la claridad y legibilidad del código.
+## Ciclos repetitivos
+### Ciclo while
+El ciclo "while" en programación permite ejecutar una acción de manera repetitiva hasta que se cumpla una condición específica. Un ejemplo práctico sería solicitar números a un usuario hasta que ingrese el valor 0. Aunque no sabemos cuántas veces se pedirá un valor, el ciclo "while" permite esta ejecución "infinita" hasta que se cumpla la condición deseada, en este caso, el ingreso del número 0. La sintaxis en Python para un ciclo "while" se utilizará de ahora en adelante en programas que requieran esta estructura.
+La sintaxis de un ciclo while es incluso más simple y "legible" que la de otros ciclos (que verémos en el siguiente artículo), pues simplemente requerimos tener clara una condición de parada. En realidad, en la mayoría de los lenguajes de alto nivel la manera de escribir un ciclo while (la sintaxis) es incluso muy similar, así que con tan solo tener bien clara una condición de finalización para el ciclo tendremos prácticamente todo hecho.
+### Ciclo for
+En Python, el ciclo for se utiliza para iterar sobre secuencias o objetos iterables. Su sintaxis básica implica declarar una variable que tomará el valor de cada elemento en el iterable durante cada iteración del bucle. Por ejemplo, al recorrer una lista de números o utilizar la función range(), el bucle for facilita la ejecución de acciones para cada elemento en la secuencia. Además, la función enumerate() puede combinarse con el bucle for para obtener tanto el valor como el índice de cada elemento en la iteración, proporcionando flexibilidad en la manipulación de datos.
+## Bibliografia
+https://datascientest.com/es/python-if-else#:~:text=If%2C%20Else%20y%20Elif%20de,campo%20de%20la%20Data%20Science.
+https://www.programarya.com/Cursos/Python/Ciclos/Ciclo-while
+https://www.programarya.com/Cursos/Python/Ciclos/Ciclo-for
